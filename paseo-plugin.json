@@ -1,0 +1,17 @@
+{
+  "id": "paseo-codeup-panel",
+  "name": "CodeUp Panel",
+  "description": "View Alibaba Cloud Yunxiao Codeup merge requests, code reviews, and AppStack release workflows in a Paseo side panel.",
+  "translations": {
+    "zh-CN": {
+      "name": "CodeUp 面板",
+      "description": "在 Paseo 侧边查看当前仓库的阿里云云效 Codeup MR、CR 评审评论，以及关注的 AppStack 研发流程进展。"
+    }
+  },
+  "media": [
+    "assets/screenshot.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.19.1"
+  }
+}
